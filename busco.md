@@ -1,3 +1,9 @@
+**OBSOLET**
+
+Note that LORA is now using BUSCO 6.0.0 and orthodb12 by default. The following list is the valis list of lineage in orthodb10. You can still use if but LORA now integrates an option --busco-print-lineage so this is redundant. This page is kept for book-keeping
+
+
+
 Here is a list of all valid busco lineage to use with sequana_lora --busco-lineage option.
 
     acidobacteria
